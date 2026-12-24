@@ -72,3 +72,7 @@ Three.js (MIT), and the Vazirmatn, Plus Jakarta Sans, and JetBrains Mono typefac
 [AdMetrics AI Pro](https://adelehshafi.github.io/admetrics-ai-pro/) is another rules-based console. [OmniSync Pro](https://adelehshafi.github.io/ecommerce-erp-sync-demo/) covers invoices and system sync.
 
 To discuss a similar project, see [github.com/Adelehshafi](https://github.com/Adelehshafi).
+
+## License
+
+The code is available under the [MIT License](LICENSE). Fonts and media keep their own licenses.
